@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Hitorio — a calm place to share thoughts and connect."
+    />
+    <title>Hitorio</title>
+    <link rel="stylesheet" href="hitorio.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar-left" aria-label="Main navigation">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">H</span>
+          <div>
+            <h1>Hitorio</h1>
+            <p>Share quietly, connect deeply</p>
+          </div>
+        </div>
+        <nav aria-label="Primary">
+          <ul class="nav-list">
+            <li>
+              <a href="#" aria-current="page"
+                ><span class="nav-icon" aria-hidden="true">⌂</span>
+                <span>Home</span></a
+              >
+            </li>
+            <li>
+              <a href="#"
+                ><span class="nav-icon" aria-hidden="true">◎</span>
+                <span>Explore</span></a
+              >
+            </li>
+            <li>
+              <a href="#"
+                ><span class="nav-icon" aria-hidden="true">✉</span>
+                <span>Messages</span></a
+              >
+            </li>
+            <li>
+              <a href="#"
+                ><span class="nav-icon" aria-hidden="true">◉</span>
+                <span>Notifications</span></a
+              >
+            </li>
+            <li>
+              <a href="#"
+                ><span class="nav-icon" aria-hidden="true">☺</span>
+                <span>Profile</span></a
+              >
+            </li>
+          </ul>
+        </nav>
+        <button type="button" class="compose-btn">New post</button>
+      </aside>
+
+      <div class="main-col">
+        <header class="top-bar">
+          <h2>Home</h2>
+          <div class="search search-wrap">
+            <label class="visually-hidden" for="search-q">Search Hitorio</label>
+            <input
+              id="search-q"
+              type="search"
+              placeholder="Search people and posts"
+              autocomplete="off"
+            />
+          </div>
+        </header>
+
+        <section class="composer" aria-label="Write a new post">
+          <div class="avatar" aria-hidden="true">You</div>
+          <div class="composer-body">
+            <label class="visually-hidden" for="post-body"
+              >What’s on your mind?</label
+            >
+            <textarea
+              id="post-body"
+              placeholder="What’s growing in your world today?"
+            ></textarea>
+            <div class="composer-actions">
+              <button type="button" class="btn-ghost">Draft</button>
+              <button type="button" class="btn-primary-sm">Post</button>
+            </div>
+          </div>
+        </section>
+
+        <main class="feed" aria-label="Feed">
+          <article class="post">
+            <div class="avatar" aria-hidden="true">M</div>
+            <div>
+              <header class="post-header">
+                <span class="post-name">Mira Chen</span>
+                <span class="post-handle">@mira.codes</span>
+                <time class="post-time" datetime="2026-05-02T14:30">2h</time>
+              </header>
+              <p class="post-text">
+                Shipped a tiny CSS-only dark theme today. Sometimes the best
+                feature is what you don’t notice — it just feels right.
+              </p>
+              <div class="post-actions">
+                <button type="button">
+                  <span aria-hidden="true">↩</span> Reply
+                </button>
+                <button type="button">
+                  <span aria-hidden="true">↻</span> Repost
+                </button>
+                <button type="button">
+                  <span aria-hidden="true">♥</span> Like
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="post">
+            <div class="avatar" aria-hidden="true">J</div>
+            <div>
+              <header class="post-header">
+                <span class="post-name">Jordan Ellis</span>
+                <span class="post-handle">@jordanreads</span>
+                <time class="post-time" datetime="2026-05-02T11:00">5h</time>
+              </header>
+              <p class="post-text">
+                Garden update: the herbs are finally winning against the snails.
+                Small victories only on Hitorio 🌿
+              </p>
+              <div class="post-actions">
+                <button type="button">
+                  <span aria-hidden="true">↩</span> Reply
+                </button>
+                <button type="button">
+                  <span aria-hidden="true">↻</span> Repost
+                </button>
+                <button type="button">
+                  <span aria-hidden="true">♥</span> Like
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="post">
+            <div class="avatar" aria-hidden="true">A</div>
+            <div>
+              <header class="post-header">
+                <span class="post-name">Avery Park</span>
+                <span class="post-handle">@averypm</span>
+                <time class="post-time" datetime="2026-05-01T20:15"
+                  >Yesterday</time
+                >
+              </header>
+              <p class="post-text">
+                Looking for friends who post long threads about playlists and
+                nothing else. DM me your best “rain on the window” track.
+              </p>
+              <div class="post-actions">
+                <button type="button">
+                  <span aria-hidden="true">↩</span> Reply
+                </button>
+                <button type="button">
+                  <span aria-hidden="true">↻</span> Repost
+                </button>
+                <button type="button">
+                  <span aria-hidden="true">♥</span> Like
+                </button>
+              </div>
+            </div>
+          </article>
+        </main>
+
+        <footer class="site-footer">
+          <a href="#">Terms</a> · <a href="#">Privacy</a> ·
+          <a href="#">Help</a> · © 2026 Hitorio
+        </footer>
+      </div>
+
+      <aside class="sidebar-right" aria-label="Discover">
+        <div class="panel">
+          <h3>Trending on Hitorio</h3>
+          <div class="trend">
+            <div class="trend-tag">#GreenRoom</div>
+            <div class="trend-meta">2.1k posts · Spaces</div>
+          </div>
+          <div class="trend">
+            <div class="trend-tag">#LateNightCommits</div>
+            <div class="trend-meta">Dev · Rising</div>
+          </div>
+          <div class="trend">
+            <div class="trend-tag">Study Forest</div>
+            <div class="trend-meta">1.4k posting now</div>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Who to follow</h3>
+          <div class="suggest">
+            <div
+              class="avatar"
+              style="width: 40px; height: 40px; font-size: 0.8rem"
+              aria-hidden="true"
+            >
+              R
+            </div>
+            <div class="suggest-info">
+              <strong>Rio Navarro</strong>
+              <span>@rionav</span>
+            </div>
+            <button type="button">Follow</button>
+          </div>
+          <div class="suggest">
+            <div
+              class="avatar"
+              style="width: 40px; height: 40px; font-size: 0.8rem"
+              aria-hidden="true"
+            >
+              S
+            </div>
+            <div class="suggest-info">
+              <strong>Sam Okonkwo</strong>
+              <span>@samowrites</span>
+            </div>
+            <button type="button">Follow</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </body>
+</html>
